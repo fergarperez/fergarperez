@@ -34,13 +34,11 @@ Me apasiona entender cómo funcionan las cosas por debajo —desde protocolos en
 
 | Frontend | Backend & Datos | Infraestructura & Herramientas |
 | :---: | :---: | :---: |
-| ![NextJS](assets/icons/nextjs_icon_dark.svg) Next.js | ![NodeJS](assets/icons/nodejs.svg) Node.js | ![Docker](assets/icons/docker.svg) Docker |
-| ![ReactJS](assets/icons/react.svg) React | ![ExpressJS](assets/icons/expressjs.svg) Express.js | ![Vercel](assets/icons/Vercel_light.svg) Vercel |
-| ![TypeScript](assets/icons/typescript.svg) TypeScript | ![PostgreSQL](assets/icons/postgresql.svg) PostgreSQL | ![Git](assets/icons/git.svg) Git |
-| ![TailwindCSS](assets/icons/tailwindcss.svg) Tailwind CSS | ![Prisma](assets/icons/prisma.svg) Prisma ORM | ![n8n](assets/icons/n8n.svg) n8n |
-| ![Shadcn UI](assets/icons/shadcn/ui_light.svg) shadcn/ui | ![Supabase](assets/icons/supabase.svg) Supabase / Neon | ![Cloudinary](assets/icons/cloudinary.svg) Cloudinary |
-
-*(Nota: Si prefieres mostrar solo los iconos que ya tienes subidos en `assets/icons/`, avísame y ajusto la tabla exactamente a los archivos existentes).*
+| <img src="assets/icons/nextjs_icon_dark.svg" width="28" height="28" alt="Next.js" /> Next.js | <img src="assets/icons/nodejs.svg" width="28" height="28" alt="Node.js" /> Node.js | <img src="assets/icons/docker.svg" width="28" height="28" alt="Docker" /> Docker |
+| <img src="assets/icons/react.svg" width="28" height="28" alt="React" /> React | <img src="assets/icons/expressjs.svg" width="28" height="28" alt="Express.js" /> Express.js | <img src="assets/icons/Vercel_light.svg" width="28" height="28" alt="Vercel" /> Vercel |
+| <img src="assets/icons/typescript.svg" width="28" height="28" alt="TypeScript" /> TypeScript | <img src="assets/icons/postgresql.svg" width="28" height="28" alt="PostgreSQL" /> PostgreSQL | <img src="assets/icons/git.svg" width="28" height="28" alt="Git" /> Git |
+| <img src="assets/icons/tailwindcss.svg" width="28" height="28" alt="Tailwind CSS" /> Tailwind CSS | <img src="assets/icons/prisma.svg" width="28" height="28" alt="Prisma" /> Prisma ORM | <img src="assets/icons/n8n.svg" width="28" height="28" alt="n8n" /> n8n |
+| <img src="assets/icons/shadcn/ui_light.svg" width="28" height="28" alt="shadcn/ui" /> shadcn/ui | <img src="assets/icons/supabase.svg" width="28" height="28" alt="Supabase" /> Supabase / Neon | <img src="assets/icons/cloudinary.svg" width="28" height="28" alt="Cloudinary" /> Cloudinary |
 
 ---
 
