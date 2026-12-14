@@ -25,7 +25,7 @@ Me apasiona entender cómo funcionan las cosas por debajo —desde protocolos en
 
 * 📚 **[CapyStudy](https://capystudy.com):** Plataforma educativa con IA para transformar apuntes y PDFs en resúmenes, flashcards y tests interactivos con mecánicas de gamificación.
 * 💳 **[Pagaviso](https://github.com/fergarperez):** Gestor de suscripciones open-source con recordatorios automatizados mediante workflows self-hosted.
-* 🎨 **Proyectos desde cero:** Pizarra colaborativa en tiempo real (Canvas + Socket.io) **[Mini-Excalidraw](https://github.com/fergarperez):**.
+* 🎨 **Proyectos desde cero:** Pizarra colaborativa en tiempo real (Canvas + Socket.io) **[Mini-Excalidraw](https://excalidraw-mini-ashy.vercel.app/)**.
 * 📄 **Productos lanzados:** **[fitcv.tech](https://fitcv.tech)** (optimización de currículums con IA) y **[ReviewReply](https://reviewreply.es)** (automatización de reseñas para negocios locales).
 
 ---
